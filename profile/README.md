@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-banner-ink.png">
   <source media="(prefers-color-scheme: light)" srcset="./assets/profile-banner-paper.png">
-  <img alt="Started — Software engineering, independently." src="./assets/profile-banner-paper.png" width="100%">
+  <img alt="Started — Relay emblem, wordmark and tagline: Software engineering, independently." src="./assets/profile-banner-paper.png" width="100%">
 </picture>
 
 # Your models. Your tools. Your source code.
